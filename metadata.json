@@ -1,0 +1,6 @@
+{
+  "name": "A1 Goethe / telc German Exam Suite",
+  "description": "Comprehensive A1 Goethe-Zertifikat (Start Deutsch 1) & telc Deutsch A1 Exam Suite featuring 10 complete Modul Schreiben exam sets (20 min, 25 pts) and 10 complete Modul Lesen exam sets (25 min, 25 pts, 150 items), candidate details, CBT test simulation, scoring guides, model answers, and high-fidelity PDF & DOCX export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
